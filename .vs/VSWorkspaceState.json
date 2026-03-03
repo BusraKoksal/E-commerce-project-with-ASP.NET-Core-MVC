@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\StoreApp",
+    "\\StoreApp\\Areas",
+    "\\StoreApp\\Areas\\Admin",
+    "\\StoreApp\\Areas\\Admin\\Controllers",
+    "\\StoreApp\\Areas\\Admin\\Views",
+    "\\StoreApp\\Areas\\Admin\\Views\\Product",
+    "\\StoreApp\\Controllers"
+  ],
+  "SelectedNode": "\\StoreApp\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+  "PreviewInSolutionExplorer": false
+}

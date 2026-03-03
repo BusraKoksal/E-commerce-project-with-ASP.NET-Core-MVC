@@ -1,0 +1,15 @@
+C:\BTKMVCKURS\Store\Repositories\bin\Debug\net6.0\Repositories.deps.json
+C:\BTKMVCKURS\Store\Repositories\bin\Debug\net6.0\Repositories.dll
+C:\BTKMVCKURS\Store\Repositories\bin\Debug\net6.0\Repositories.pdb
+C:\BTKMVCKURS\Store\Repositories\bin\Debug\net6.0\Entities.dll
+C:\BTKMVCKURS\Store\Repositories\bin\Debug\net6.0\Entities.pdb
+C:\BTKMVCKURS\Store\Repositories\obj\Debug\net6.0\Repositories.csproj.AssemblyReference.cache
+C:\BTKMVCKURS\Store\Repositories\obj\Debug\net6.0\Repositories.GeneratedMSBuildEditorConfig.editorconfig
+C:\BTKMVCKURS\Store\Repositories\obj\Debug\net6.0\Repositories.AssemblyInfoInputs.cache
+C:\BTKMVCKURS\Store\Repositories\obj\Debug\net6.0\Repositories.AssemblyInfo.cs
+C:\BTKMVCKURS\Store\Repositories\obj\Debug\net6.0\Repositories.csproj.CoreCompileInputs.cache
+C:\BTKMVCKURS\Store\Repositories\obj\Debug\net6.0\Repositories.csproj.CopyComplete
+C:\BTKMVCKURS\Store\Repositories\obj\Debug\net6.0\Repositories.dll
+C:\BTKMVCKURS\Store\Repositories\obj\Debug\net6.0\refint\Repositories.dll
+C:\BTKMVCKURS\Store\Repositories\obj\Debug\net6.0\Repositories.pdb
+C:\BTKMVCKURS\Store\Repositories\obj\Debug\net6.0\ref\Repositories.dll

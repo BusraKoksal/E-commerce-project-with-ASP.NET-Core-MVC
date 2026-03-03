@@ -1,0 +1,29 @@
+@model IQueryable<Product>
+
+<div class="row">
+    <div class="col-md-3">
+    @await Component.InvokeAsync("CategoriesMenu")
+    </div>
+    <div class="col-md-9">
+        <div class="container my-3">
+            <div class="row">
+                @foreach (Product prd in Model)
+                {   
+
+                    <partial name="_ProductCard" model="@prd" />
+
+                }
+            </div>
+        </div>
+    </div>
+
+
+
+
+</div>
+
+@section Footer {
+    <div>
+        only footer index footer
+    </div>
+}
